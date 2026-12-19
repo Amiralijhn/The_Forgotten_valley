@@ -1,0 +1,39 @@
+[18392:38148:1202/020509.520:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[18392:28808:1202/020509.646:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[18392:38148:1202/020509.674:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[18392:38148:1202/031520.399:ERROR:device_event_log_impl.cc(196)] [03:15:20.350] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[18392:36224:1202/110329.570:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[11388:40964:1202/110329.574:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[18392:36224:1202/115446.926:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[11388:14848:1202/115446.946:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[18392:36224:1202/115451.930:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[11388:14848:1202/115451.965:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[18392:36224:1202/115456.990:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[11388:14848:1202/115457.002:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[11388:31852:1202/115457.058:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[18392:33108:1202/115457.067:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[18392:38148:1202/115511.341:ERROR:device_event_log_impl.cc(196)] [11:55:11.321] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[18392:1196:1202/115525.838:ERROR:cert_verify_proc_builtin.cc(1063)] CertVerifyProcBuiltin for optimizationguide-pa.googleapis.com failed:
+----- Certificate i=0 (C=US,O=Aruba Networks,CN=securelogin.arubanetworks.com) -----
+ERROR: No matching issuer found
+
+
+[11388:43444:1202/115526.169:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -202
+[18392:36224:1202/115847.458:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[11388:14848:1202/115847.461:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[18392:38148:1202/123226.740:ERROR:device_event_log_impl.cc(196)] [12:32:26.481] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[18392:36224:1202/130527.243:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[11388:14848:1202/130527.294:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[18392:36224:1202/132445.121:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[11388:31852:1202/132445.577:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[18392:36224:1202/132455.127:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[11388:14848:1202/132455.585:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[18392:36224:1202/132515.129:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[11388:14848:1202/132515.640:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[18392:38148:1202/133024.819:ERROR:device_event_log_impl.cc(196)] [13:30:24.781] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[11388:31852:1202/151742.503:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[18392:36224:1202/151742.506:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[18392:36224:1202/151742.518:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[18392:36224:1202/151742.528:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[11388:14848:1202/151742.530:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[18392:38148:1202/152715.699:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

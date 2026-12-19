@@ -1,0 +1,36 @@
+Folder PATH listing for volume OS
+Volume serial number is 8C08-C0AD
+C:\USERS\JAHAN\ONEDRIVE\DOCUMENTS\UNREAL PROJECTS\GAM537_THIRDPERSON\CONTENT\BLUEPRINTS
+|   BP_ApplePickup.uasset
+|   BP_AudioManager.uasset
+|   BP_BridgeTrigger.uasset
+|   BP_DayNightCycle.uasset
+|   BP_ForestAudioZone.uasset
+|   BP_FrozenPeakDiscovery.uasset
+|   BP_HiddenTreasure.uasset
+|   BP_redApplePickup.uasset
+|   BP_ScholarNote.uasset
+|   BP_Shrine.uasset
+|   BP_SpikeTrap.uasset
+|   BP_Treasure.uasset
+|   BP_Treasure_5.uasset
+|   BP_Treasure_5_fixed.uasset
+|   BP_Treasure_Epic.uasset
+|   BP_Treasure_Legendary.uasset
+|   BP_Treasure_Rare.uasset
+|   BP_VillageGate.uasset
+|   BP_WaterAudio.uasset
+|   BP_WelcomeTrigger.uasset
+|   WBP_GameOver.uasset
+|   WBP_PauseMenu.uasset
+|   WBP_PlayerHUD.uasset
+|   WBP_QuestIndicator.uasset
+|   WBP_QuestJournal.uasset
+|   WBP_QuestTracker.uasset
+|   WBP_SettingsMenu.uasset
+|   WBP_Victory.uasset
+|   
+\---Quests
+        QuestManager.uasset
+        ST_Quest.uasset
+        
